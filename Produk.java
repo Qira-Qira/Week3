@@ -40,6 +40,11 @@ abstract public class Produk {
             System.out.println("Jumlah beli harus lebih dari 0");
             return;
         }
+
+        if(jumlahBeli > stok){
+            System.out.println("Stok: " + nama + " tidak cukup! Tersisa: " + stok);
+            return;
+        }
     }
 
     public void tampilInfo() {
