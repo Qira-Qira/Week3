@@ -22,6 +22,9 @@ public class Makanan extends Produk {
     }
 
     // Overloading
+    public double hitungDiskon(int jumlahBeli){
+        
+    }
 
     public void setExpired(int expired, String type) {
         if (type.equals("Nasi")) {
