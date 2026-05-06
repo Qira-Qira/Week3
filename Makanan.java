@@ -22,11 +22,18 @@ public class Makanan extends Produk {
     }
 
     // Overloading
+
+    // versi 1 - diskon otomatis jika beli >= 10
     public double hitungDiskon(int jumlahBeli){
         if(jumlahBeli >= 10){
             return hitungTotalHarga(jumlahBeli) * 0.05;
         }
         return 0;
+    }
+
+    // versi 2 diskon dengan presentase costum
+    public double hitungDiskon(int jumlahBeli, double persenDiskon){
+        return hitungTotalHarga(jumlahBeli) * (persenDiskon / 100);
     }
 
     public void setExpired(int expired, String type) {
