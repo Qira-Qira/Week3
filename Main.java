@@ -1,9 +1,11 @@
 public class Main {
-    public static void main (String args []){
-        Elektronik mesinCuci = new Elektronik("Samsung", 2000000.0, 20, "Alat Rumah", 5);
+    public static void main(String[] args) {
 
-        mesinCuci.setGaransi(0);
-        mesinCuci.tampilInfo();
+        Elektronik laptop = new Elektronik("Laptop Asus", 10, 8500000, "Asus", 2);
+        Elektronik hp = new Elektronik("HP Samsung", 25, 3200000, "Samsung", 1);
+        Makanan indomie = new Makanan("Indomie Goreng", 3500, 100, 10, "Mie Instan");
+        Makanan roti = new Makanan("Roti Tawar", 8000, 50, 20, "Roti");
 
+     
     }
 }
