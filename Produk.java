@@ -38,6 +38,7 @@ abstract public class Produk {
     public void beli(int jumlahBeli){
         if(jumlahBeli <= 0){
             System.out.println("Jumlah beli harus lebih dari 0");
+            return;
         }
     }
 
