@@ -23,7 +23,10 @@ public class Makanan extends Produk {
 
     // Overloading
     public double hitungDiskon(int jumlahBeli){
-        
+        if(jumlahBeli >= 10){
+            return hitungTotalHarga(jumlahBeli) * 0.05;
+        }
+        return 0;
     }
 
     public void setExpired(int expired, String type) {
