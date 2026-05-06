@@ -40,6 +40,11 @@ public class Makanan extends Produk {
         return hitungTotalHarga(jumlahBeli) - hitungDiskon(jumlahBeli);
     }
 
+    @Override
+    public double hitungPajak(double harga){
+        return harga = 0.10;
+    }
+
     public void setExpired(int expired, String type) {
         if (type.equals("Nasi")) {
             if (expired > 4) {
