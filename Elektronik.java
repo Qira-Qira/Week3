@@ -29,6 +29,11 @@ public class Elektronik extends Produk {
         return hitungTotalHarga(jumlahBeli) + hitungPajak(jumlahBeli);
     }
 
+    @Override
+    public double hitungPajak(double harga){
+        return harga * 0.20;
+    }
+
     public void setGaransi(int garansi) {
         if (garansi < 1) {
             System.out.println("Masa Expired Tidak Boleh Negatif");
