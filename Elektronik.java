@@ -8,7 +8,7 @@ public class Elektronik extends Produk {
     @Override
     public void tampilInfo(){
         System.out.println("Elektronik");
-        super.tampilInfo();
+        
         System.out.println("Masa Expired: " + garansi + " Hari");
     }
 
