@@ -1,5 +1,5 @@
 
-public class Produk {
+abstract public class Produk {
     private String nama;
     public String kategori;
     private double harga;
