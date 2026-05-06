@@ -36,6 +36,10 @@ public class Makanan extends Produk {
         return hitungTotalHarga(jumlahBeli) * (persenDiskon / 100);
     }
 
+    public double hitungHargaSetelahDiskon(int jumlahBeli){
+        return hitungTotalHarga(jumlahBeli) - hitungDiskon(jumlahBeli);
+    }
+
     public void setExpired(int expired, String type) {
         if (type.equals("Nasi")) {
             if (expired > 4) {
