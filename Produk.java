@@ -45,6 +45,8 @@ abstract public class Produk {
             System.out.println("Stok: " + nama + " tidak cukup! Tersisa: " + stok);
             return;
         }
+
+        stok -= jumlahBeli;
     }
 
     public void tampilInfo() {
