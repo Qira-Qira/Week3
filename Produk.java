@@ -36,6 +36,10 @@ public class Produk {
         return harga * jumlahBeli;
     }
 
+    public void beli(int jumlahBeli){
+
+    }
+
     public void tampilInfo() {
         System.out.println("Produk      : " + nama);
         System.out.println("Kategori    : " + kategori);
