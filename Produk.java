@@ -50,11 +50,5 @@ abstract public class Produk {
         System.out.println("Stok " + nama + " x" + jumlahBeli + " = Rp" + hitungTotalHarga(jumlahBeli) + " | Sisa stok: " + stok);
     }
 
-    public void tampilInfo() {
-        System.out.println("Produk      : " + nama);
-        System.out.println("Kategori    : " + kategori);
-        System.out.println("Harga       : Rp" + harga);
-        System.out.println("Stok        : " + stok);
-        System.out.println("-------------------");
-    }
+    public abstract void tampilInfo();
 }
