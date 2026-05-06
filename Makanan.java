@@ -9,7 +9,7 @@ public class Makanan extends Produk {
     @Override
     public void tampilInfo() {
         System.out.println("Makanan");
-        super.tampilInfo();
+        
         System.out.println("Masa Expired: " + expired + " Hari");
     }
 
