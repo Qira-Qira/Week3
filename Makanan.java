@@ -21,6 +21,8 @@ public class Makanan extends Produk {
         }
     }
 
+    // Overloading
+
     public void setExpired(int expired, String type) {
         if (type.equals("Nasi")) {
             if (expired > 4) {
