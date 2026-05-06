@@ -47,6 +47,7 @@ abstract public class Produk {
         }
 
         stok -= jumlahBeli;
+        System.out.println("Stok " + nama + " x" + jumlahBeli + " = Rp" + hitungTotalHarga(jumlahBeli) + " | Sisa stok: " + stok);
     }
 
     public void tampilInfo() {
